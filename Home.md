@@ -4,6 +4,7 @@ This is a list of feature requests.  Please feel free to vote them up or down in
 
 1. undo/redo
 1. snap nodes to a grid
+1. use https:// instead of http://
 1. allow adding background shapes behind the network on the canvas; 
 1. allow user to format samples and add more; 
 1. more stats - which?; 
