@@ -3,7 +3,7 @@
 This is a list of feature requests.  Please feel free to vote them up or down in order of importance, or add new ones.
 
 1. undo/redo
-1. display just upstream and downstream Factors
+1. display just upstream and downstream Factors (DONE)
 1. snap nodes to a grid (DONE)
 1. use https:// instead of http://
 1. allow adding background shapes behind the network on the canvas; 
