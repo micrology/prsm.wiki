@@ -2,11 +2,11 @@
 
 This is a list of feature requests.  Please feel free to vote them up or down in order of importance, or add new ones.
 
-1. hide rather than dim nodes when showing nodes in radius or up/down stream
-1. prevent nodes being shown overlapping
-1. allow links to be created from A to B and from B to A
+1. hide rather than dim nodes when showing nodes in radius or up/down stream (DONE)
+1. prevent nodes being shown overlapping - Improved; not possible to be done perfectly
+1. allow links to be created from A to B and from B to A  (DONE)
 1. change name from PRISM to something else
-1. undo/redo
+1. undo/redo  (DONE)
 1. display just upstream and downstream Factors (DONE)
 1. snap nodes to a grid (DONE)
 1. use https:// instead of http://
